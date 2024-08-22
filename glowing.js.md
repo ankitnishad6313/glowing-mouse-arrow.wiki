@@ -1,5 +1,5 @@
 (function($) {
-  $.fn.glowingCircle = function() {
+  $.fn.glowingArrow = function() {
     const element = $(this);
 
     $(document).on("mousemove", function (e) {
